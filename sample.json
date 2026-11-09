@@ -1,0 +1,634 @@
+[
+    {
+        "recordType": "partner",
+        "name": "1-Bridge Logistics Corp",
+        "partnerType": "Logistics/Multimodal",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "United States",
+        "stateProvince": "Washington",
+        "city": "Blaine",
+        "epaRegion": "10",
+        "scacCodes": [
+            "OBBL"
+        ],
+        "mcNumbers": [
+            "890026"
+        ],
+        "usDotNumbers": [
+            "2557559"
+        ],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": 2,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1-Bridge Logistics Corp",
+                "mode": "Logistics",
+                "rankingCategory": "Truck",
+                "fleetType": "For-Hire",
+                "scac": "OBBL",
+                "mcNumber": "890026",
+                "usDotNumber": "2557559",
+                "co2GramsPerMileRank": 2
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.714Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1000927605 Ontario Inc. dba Pride Group Logistics",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Mississauga",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "ONQY"
+        ],
+        "mcNumbers": [
+            "1690211"
+        ],
+        "usDotNumbers": [
+            "4329466"
+        ],
+        "canadianNscNumbers": [
+            "221384127"
+        ],
+        "bestCo2GramsPerMileRank": 4,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1000927605 ONTARIO INC.: Pride Group Logistics",
+                "mode": "Truck",
+                "rankingCategory": "Mixed",
+                "fleetType": "For-Hire",
+                "scac": "ONQY",
+                "mcNumber": "1690211",
+                "usDotNumber": "4329466",
+                "co2GramsPerMileRank": 4
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.714Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1137254 Ontario Ltd DBA Virdi Trucking Company",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Mississauga",
+        "epaRegion": "Canada",
+        "scacCodes": [],
+        "mcNumbers": [],
+        "usDotNumbers": [],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": null,
+        "emissions": null,
+        "fleets": [],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.714Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1262380 Ontario Limited dba FF Express",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Dundas",
+        "epaRegion": "Canada",
+        "scacCodes": [],
+        "mcNumbers": [],
+        "usDotNumbers": [],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": null,
+        "emissions": null,
+        "fleets": [],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.714Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1351515 Ontario Inc. dba Hans Transport",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Norval",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "HANQ"
+        ],
+        "mcNumbers": [],
+        "usDotNumbers": [
+            "3317416"
+        ],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": 4,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1351515 ONTARIO INC dba Hans Transport",
+                "mode": "Truck",
+                "rankingCategory": "TL/Dry Van",
+                "fleetType": "For-Hire",
+                "scac": "HANQ",
+                "mcNumber": null,
+                "usDotNumber": "3317416",
+                "co2GramsPerMileRank": 4
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.714Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1387431 Ontario Inc. o/a Sun Transportation Systems",
+        "partnerType": "Logistics/Multimodal",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Bolton",
+        "epaRegion": "Canada",
+        "scacCodes": [],
+        "mcNumbers": [],
+        "usDotNumbers": [],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": null,
+        "emissions": null,
+        "fleets": [],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1455492 Ontario Inc. dba RS Carrier",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Brampton",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "OFFR"
+        ],
+        "mcNumbers": [
+            "461755"
+        ],
+        "usDotNumbers": [
+            "1137120"
+        ],
+        "canadianNscNumbers": [
+            "141064304"
+        ],
+        "bestCo2GramsPerMileRank": 2,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1455492 ONTARIO INC. dba RS CARRIER",
+                "mode": "Truck",
+                "rankingCategory": "Refrigerated",
+                "fleetType": "For-Hire",
+                "scac": "OFFR",
+                "mcNumber": "461755",
+                "usDotNumber": "1137120",
+                "co2GramsPerMileRank": 2
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1507465 Ontario Inc. dba Right Track Transport",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Cambridge",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "RHDT"
+        ],
+        "mcNumbers": [],
+        "usDotNumbers": [
+            "3487537"
+        ],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": 4,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1507465 Ontario Inc. dba Right Track Transport",
+                "mode": "Truck",
+                "rankingCategory": "TL/Dry Van",
+                "fleetType": "For-hire",
+                "scac": "RHDT",
+                "mcNumber": null,
+                "usDotNumber": "3487537",
+                "co2GramsPerMileRank": 4
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "152207 Canada Inc. dba TTR Transport/TSN Express",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Oshawa",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "TTRH"
+        ],
+        "mcNumbers": [
+            "199584"
+        ],
+        "usDotNumbers": [
+            "364579"
+        ],
+        "canadianNscNumbers": [
+            "090-969-886"
+        ],
+        "bestCo2GramsPerMileRank": 1,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "152207 Canada Inc. DBA TTR Transport/TSN Express",
+                "mode": "Truck",
+                "rankingCategory": "TL/Dry Van",
+                "fleetType": "For-Hire",
+                "scac": "TTRH",
+                "mcNumber": "199584",
+                "usDotNumber": "364579",
+                "co2GramsPerMileRank": 1
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1527530 Ontario Inc dba M&M Carriers",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Acton",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "MNMR"
+        ],
+        "mcNumbers": [
+            "462120"
+        ],
+        "usDotNumbers": [
+            "1159500"
+        ],
+        "canadianNscNumbers": [
+            "142970520"
+        ],
+        "bestCo2GramsPerMileRank": 5,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1527530 ONTARIO INC DBA M&M CARRIERS",
+                "mode": "Truck",
+                "rankingCategory": "TL/Dry Van",
+                "fleetType": "For-Hire",
+                "scac": "MNMR",
+                "mcNumber": "462120",
+                "usDotNumber": "1159500",
+                "co2GramsPerMileRank": 5
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1531327 Ontario Ltd. dba AC Transport",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Oakville",
+        "epaRegion": "Canada",
+        "scacCodes": [],
+        "mcNumbers": [],
+        "usDotNumbers": [],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": null,
+        "emissions": null,
+        "fleets": [],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1541335 Ontario Inc./Road Link Xpress",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Mississauga",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "ROAD"
+        ],
+        "mcNumbers": [
+            "442882"
+        ],
+        "usDotNumbers": [
+            "1063823"
+        ],
+        "canadianNscNumbers": [
+            "143440740"
+        ],
+        "bestCo2GramsPerMileRank": 5,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1541335 Ontario Inc./Road Link Xpress",
+                "mode": "Truck",
+                "rankingCategory": "TL/Dry Van",
+                "fleetType": "For-Hire",
+                "scac": "ROAD",
+                "mcNumber": "442882",
+                "usDotNumber": "1063823",
+                "co2GramsPerMileRank": 5
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1559514 Ontario Ltd. dba Aikam Logistics Inc.",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Mississauga",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "AKQL"
+        ],
+        "mcNumbers": [],
+        "usDotNumbers": [
+            "2051163"
+        ],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": 4,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1559514 Ontario Ltd. dba Aikam Logistics Inc.",
+                "mode": "Truck",
+                "rankingCategory": "TL/Dry Van",
+                "fleetType": "For-hire",
+                "scac": "AKQL",
+                "mcNumber": null,
+                "usDotNumber": "2051163",
+                "co2GramsPerMileRank": 4
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1579901 Ontario Inc DBA ASL Global Logistics",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Brampton",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "AGBM"
+        ],
+        "mcNumbers": [
+            "464977"
+        ],
+        "usDotNumbers": [
+            "1154243"
+        ],
+        "canadianNscNumbers": [
+            "146064145"
+        ],
+        "bestCo2GramsPerMileRank": 4,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1579901 Ontario Inc.: ASL Global Logistics",
+                "mode": "Truck",
+                "rankingCategory": "Mixed",
+                "fleetType": "For-Hire",
+                "scac": "AGBM",
+                "mcNumber": "464977",
+                "usDotNumber": "1154243",
+                "co2GramsPerMileRank": 4
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1583079 Ontario Inc. dba R&G Transport",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Oakville",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "RGAF"
+        ],
+        "mcNumbers": [
+            "875942"
+        ],
+        "usDotNumbers": [
+            "2522698"
+        ],
+        "canadianNscNumbers": [
+            "163190368"
+        ],
+        "bestCo2GramsPerMileRank": 3,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1583079 ONTARIO INC DBA R&G TRANSPORT",
+                "mode": "Truck",
+                "rankingCategory": "TL/Dry Van",
+                "fleetType": "For-hire",
+                "scac": "RGAF",
+                "mcNumber": "875942",
+                "usDotNumber": "2522698",
+                "co2GramsPerMileRank": 3
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1616270 Ontario Inc. dba DM Transport",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Bolton",
+        "epaRegion": "Canada",
+        "scacCodes": [],
+        "mcNumbers": [],
+        "usDotNumbers": [],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": null,
+        "emissions": null,
+        "fleets": [],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1626919 Ontario Inc. dba Gold Freight",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Georgetown",
+        "epaRegion": "Canada",
+        "scacCodes": [],
+        "mcNumbers": [],
+        "usDotNumbers": [],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": null,
+        "emissions": null,
+        "fleets": [],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1628939 Ontario Ltd. O/A P&D Freightlines",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Ontario",
+        "city": "Mississauga",
+        "epaRegion": "Canada",
+        "scacCodes": [
+            "PDGH"
+        ],
+        "mcNumbers": [
+            "521737"
+        ],
+        "usDotNumbers": [
+            "1360591"
+        ],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": 2,
+        "emissions": null,
+        "fleets": [
+            {
+                "fleetName": "1628939 Ontario Ltd. O/A P&D Freightlines",
+                "mode": "Truck",
+                "rankingCategory": "Mixed",
+                "fleetType": "For-Hire",
+                "scac": "PDGH",
+                "mcNumber": "521737",
+                "usDotNumber": "1360591",
+                "co2GramsPerMileRank": 2
+            }
+        ],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1982635 Alberta Ltd. dba Speedlogistics Truck Line",
+        "partnerType": "Truck Carrier",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "Canada",
+        "stateProvince": "Alberta",
+        "city": "Edmonton",
+        "epaRegion": "Canada",
+        "scacCodes": [],
+        "mcNumbers": [],
+        "usDotNumbers": [],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": null,
+        "emissions": null,
+        "fleets": [],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    },
+    {
+        "recordType": "partner",
+        "name": "1Finity Americas, Inc.",
+        "partnerType": "Shipper",
+        "mode": null,
+        "rankingCategory": null,
+        "fleetType": null,
+        "country": "United States",
+        "stateProvince": "Texas",
+        "city": "Dallas",
+        "epaRegion": "06",
+        "scacCodes": [],
+        "mcNumbers": [],
+        "usDotNumbers": [],
+        "canadianNscNumbers": [],
+        "bestCo2GramsPerMileRank": null,
+        "emissions": null,
+        "fleets": [],
+        "dataYear": 2025,
+        "scrapedAt": "2026-11-08T18:59:06.715Z"
+    }
+]
