@@ -34,7 +34,7 @@ run = client.actor("rel8ble/smartway-partners-scraper").call(run_input={
     "requireDotNumber": True,
     "maxResults": 200,
 })
-for r in client.dataset(run["defaultDatasetId"]).iterate_items():
+for r in client.dataset(run.default_dataset_id).iterate_items():
     print(r["name"], r["city"], r["usDotNumbers"], r["bestCo2GramsPerMileRank"])
 ```
 

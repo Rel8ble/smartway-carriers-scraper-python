@@ -25,7 +25,7 @@ def fetch(token, states, categories, partner_types, max_results):
         "maxResults": max_results,
     }
     run = client.actor(ACTOR).call(run_input={k: v for k, v in run_input.items() if v})
-    return client.dataset(run["defaultDatasetId"]).list_items().items
+    return client.dataset(run.default_dataset_id).list_items().items
 
 
 def write_csv(rows, path):
